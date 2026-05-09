@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: 248 250 252;
+    --surface: 255 255 255;
+    --surface-elevated: 255 255 255;
+    --text-primary: 15 23 42;
+    --text-secondary: 100 116 139;
+    --border: 226 232 240;
+    --primary: 99 102 241;
+    --success: 16 185 129;
+    --danger: 239 68 68;
+    --warning: 245 158 11;
+  }
+  .dark:root, .dark {
+    --bg: 15 23 42;
+    --surface: 30 41 59;
+    --surface-elevated: 51 65 85;
+    --text-primary: 248 250 252;
+    --text-secondary: 148 163 184;
+    --border: 51 65 85;
+    --primary: 129 140 248;
+    --success: 52 211 153;
+    --danger: 248 113 113;
+    --warning: 251 191 36;
+  }
+}

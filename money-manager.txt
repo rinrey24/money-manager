@@ -1,0 +1,8 @@
+bug dan tambahan:
+1. saat ganti theme, layar navigasi dibawah tertutup [ss]
+2. total balance tidak sum
+3. di tampilan home tidak ada tanggal atau bulan
+4. di menu transaksi, saat cari tidak bisa cari category, hanya bisa cari catatan
+5. di menu tambah transaksi, saat ketik note keyboard menutupi catatannya, dan juga saat input jumlah tambahkan pemisah titik atau koma
+6. di menu stats angkanya tidak terbaca sempurna (kalua kepancangan bisa pakai k missal 50.000 jadi 5k)
+7. di menu home tambahkan stats sedikit jadi seperti dashboard awal

@@ -1,0 +1,22 @@
+import { create } from "zustand";
+import { persist, createJSONStorage } from "zustand/middleware";
+import AsyncStorage from "@react-native-async-storage/async-storage";
+import type { ThemeMode } from "@/types";
+
+interface ThemeState {
+  mode: ThemeMode;
+  setMode: (m: ThemeMode) => void;
+}
+
+export const useThemeStore = create<ThemeState>()(
+  persist(
+    (set) => ({
+      mode: "system",
+      setMode: (mode) => set({ mode }),
+    }),
+    {
+      name: "theme-store",
+      storage: createJSONStorage(() => AsyncStorage),
+    }
+  )
+);
